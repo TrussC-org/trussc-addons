@@ -5,18 +5,6 @@
       "url": "https://github.com/tettou771/tcxArtnet"
     },
     {
-      "name": "tcxAruco",
-      "url": "https://github.com/TrussC-org/tcxAruco"
-    },
-    {
-      "name": "tcxAzureKinect",
-      "url": "https://github.com/tettou771/tcxAzureKinect"
-    },
-    {
-      "name": "tcxAzureKinectBodyTracking",
-      "url": "https://github.com/icq4ever/tcxAzureKinectBodyTracking"
-    },
-    {
       "name": "tcxGPT",
       "url": "https://github.com/TrussC-org/tcxGPT"
     },
@@ -29,10 +17,6 @@
       "url": "https://github.com/tettou771/tcxGlitch"
     },
     {
-      "name": "tcxIME",
-      "url": "https://github.com/tettou771/tcxIME"
-    },
-    {
       "name": "tcxJev",
       "url": "https://github.com/tettou771/tcxJev"
     },
@@ -41,20 +25,12 @@
       "url": "https://github.com/icq4ever/tcxLicense"
     },
     {
-      "name": "tcxMQTT",
-      "url": "https://github.com/tettou771/tcxMQTT"
-    },
-    {
       "name": "tcxNatNet",
       "url": "https://github.com/icq4ever/tcxNatNet"
     },
     {
       "name": "tcxOnnx",
       "url": "https://github.com/tettou771/tcxOnnx"
-    },
-    {
-      "name": "tcxOpenCV",
-      "url": "https://github.com/TrussC-org/tcxOpenCV"
     },
     {
       "name": "tcxOpenStreetMap",
@@ -69,36 +45,8 @@
       "url": "https://github.com/tettou771/tcxPhysics"
     },
     {
-      "name": "tcxPly",
-      "url": "https://github.com/tettou771/tcxPly"
-    },
-    {
-      "name": "tcxQTMRT",
-      "url": "https://github.com/icq4ever/tcxQTMRT"
-    },
-    {
-      "name": "tcxQr",
-      "url": "https://github.com/icq4ever/tcxQr"
-    },
-    {
-      "name": "tcxRealSense",
-      "url": "https://github.com/tettou771/tcxRealSense"
-    },
-    {
       "name": "tcxSpout",
       "url": "https://github.com/icq4ever/tcxSpout"
-    },
-    {
-      "name": "tcxSyphon",
-      "url": "https://github.com/tettou771/tcxSyphon"
-    },
-    {
-      "name": "tcxTcv",
-      "url": "https://github.com/TrussC-org/tcxTcv"
-    },
-    {
-      "name": "tcxVoronoi",
-      "url": "https://github.com/tettou771/tcxVoronoi"
     }
   ]
 }
